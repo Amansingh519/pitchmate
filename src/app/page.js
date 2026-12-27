@@ -387,7 +387,7 @@ export default function LandingPage() {
         <section id="home" className="relative z-10 scroll-mt-8 px-4 pb-20 pt-16 sm:px-6 sm:pt-20 lg:px-8">
           <div className="mx-auto max-w-6xl text-center">
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-violet-500/10 px-4 py-1.5 text-xs font-semibold text-violet-200 shadow-[0_0_25px_rgba(124,58,237,0.15)] backdrop-blur-xl">
-              <Sparkles className="h-3.5 w-3.5 text-violet-300" /> Powered by Gemini 2.5 Flash
+              <Sparkles className="h-3.5 w-3.5 text-violet-300" /> Powered by Groq AI
             </div>
             <h1 className="mx-auto max-w-5xl text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
               Master Every Interview, Pitch &amp;{" "}
@@ -521,11 +521,11 @@ export default function LandingPage() {
                 <h3 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">From raw input to ready-to-share work.</h3>
               </div>
               <div className="grid gap-4 md:grid-cols-3">
-                {[
-                  { step: "01", title: "Add your starting point", text: "Upload a resume, paste a job description, or enter the topic and source notes for your pitch.", icon: FileText, color: "text-indigo-200" },
-                  { step: "02", title: "Gemini 2.5 Flash analysis", text: "Get structured role insights, interview practice, or a cohesive presentation outline tailored to your goal.", icon: Sparkles, color: "text-violet-200" },
-                  { step: "03", title: "Export, practice & grow", text: "Download an editable .PPTX, review interview feedback, and keep your progress together in your workspace.", icon: Download, color: "text-emerald-200" },
-                ].map(({ step, title, text, icon: Icon, color }) => (
+                  {[
+                    { step: "01", title: "Add your starting point", text: "Upload a resume, paste a job description, or enter the topic and source notes for your pitch.", icon: FileText, color: "text-indigo-200" },
+                    { step: "02", title: "Groq AI analysis", text: "Get structured role insights, interview practice, or a cohesive presentation outline tailored to your goal.", icon: Sparkles, color: "text-violet-200" },
+                    { step: "03", title: "Export, practice & grow", text: "Download an editable .PPTX, review interview feedback, and keep your progress together in your workspace.", icon: Download, color: "text-emerald-200" },
+                  ].map(({ step, title, text, icon: Icon, color }) => (
                   <article key={step} className="glass-surface relative rounded-2xl p-5 sm:p-6">
                     <div className="flex items-center justify-between">
                       <span className={`text-xs font-bold tracking-[0.18em] ${color}`}>STEP {step}</span>
@@ -561,7 +561,7 @@ export default function LandingPage() {
               </div>
               <div className="grid gap-3 sm:grid-cols-2">
                 {[
-                  { title: "Gemini 2.5 Flash", detail: "Sub-2s structured JSON AI responses", icon: Sparkles, color: "text-violet-200" },
+                  { title: "Groq AI", detail: "Sub-2s structured JSON AI responses", icon: Sparkles, color: "text-violet-200" },
                   { title: "100% Private Cloud Sync", detail: "Firebase Auth + user-isolated Firestore", icon: LockKeyhole, color: "text-cyan-200" },
                   { title: "Native .PPTX Export", detail: "Client-side rendering with pptxgenjs", icon: Presentation, color: "text-orange-200" },
                   { title: "Voice-First Practice", detail: "Real-time browser speech recognition", icon: AudioLines, color: "text-emerald-200" },
