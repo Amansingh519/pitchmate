@@ -3,6 +3,7 @@ const nextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  serverExternalPackages: ["unpdf", "pdfjs-dist"],
   turbopack: {
     rules: {
       "*.css": {
